@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiranga Kitchen | Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="band s">
+    <div class="icons" aria-hidden="true"><span>🥞</span><span>🍗</span><span>🍛</span><span>🍨</span><span>☕</span></div>
+  </div>
+  <div class="band w">
+    <h1>Tiranga<br>Kitchen</h1>
+    <div class="wheel" id="heroWheel"></div>
+  </div>
+  <div class="band g">
+    <a class="cta" href="#cats">Order now</a>
+    <span class="hrs">8 am – 11 pm</span>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<nav class="cats" id="cats" aria-label="Menu categories">
+  <div class="tabs" id="tabs"><span class="pill" id="pill"></span></div>
+  <label class="veg" title="Veg only">
+    <input type="checkbox" id="veg" aria-label="Veg only">
+    <span class="sw"></span>
+    <i class="dot veg"></i>
+  </label>
+</nav>
+
+<main id="menu"></main>
+
+<footer><span>8 am – 11 pm</span><span>+91 98765 43210</span></footer>
+
+<div class="bar" id="bar">
+  <div class="sum"><strong id="cnt">0 items</strong><span id="tot">₹0</span></div>
+  <button id="view">Review</button>
+</div>
+
+<div class="ov" id="ov" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-label="Your order">
+    <div id="order">
+      <h3>Your order</h3>
+      <ul id="lines"></ul>
+      <div class="total"><span>Total</span><b id="sum"></b></div>
+      <div class="acts"><button class="ghost" data-close>Back</button><button class="solid" id="confirm">Place order</button></div>
+    </div>
+    <div id="done" hidden>
+      <div class="wheel big" id="doneWheel"></div>
+      <h3>Order placed</h3>
+      <p class="token" id="token"></p>
+      <button class="solid" data-close>Done</button>
+    </div>
+  </div>
+</div>
+
+<canvas id="fx"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
